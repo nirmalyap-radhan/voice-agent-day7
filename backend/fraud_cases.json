@@ -1,0 +1,19 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "created_at": "2025-11-27T02:07:35.096127",
+    "customer_name": "Alex Morgan",
+    "phone": "+1-555-0100",
+    "card_last4": "4242",
+    "transaction": {
+      "timestamp": "2025-11-27T02:07:35.096146",
+      "amount": 349.99,
+      "currency": "USD",
+      "merchant": "Fancy Electronics LTD",
+      "location": "Online",
+      "description": "One-time purchase - 4x USB-C docking station"
+    },
+    "status": "pending_verification",
+    "outcome_note": ""
+  }
+]

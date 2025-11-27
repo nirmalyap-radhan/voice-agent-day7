@@ -1,0 +1,91 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "account_name": "Test Customer",
+    "card_last4": "1234",
+    "transaction": {
+      "amount": "USD 349.99",
+      "merchant": "Lux Gadget Co.",
+      "date": "2025-11-20 14:08",
+      "location": "Online"
+    },
+    "status": "open",
+    "outcome_note": null,
+    "history": []
+  },
+  {
+    "case_id": "CASE-1764211480",
+    "userName": "nirmalia",
+    "securityIdentifier": "S-11480",
+    "cardEnding": "1111",
+    "case": "verification_failed",
+    "transactionAmount": "$19.99",
+    "transactionName": "Mock Merchant",
+    "transactionTime": "2025-11-27T08:14:40.393285",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "mockstore.example.com",
+    "securityQuestion": "What are the last 4 digits of the card on file?",
+    "outcome_note": "User failed security verification.",
+    "updated_at": "2025-11-27T08:15:04.347348"
+  },
+  {
+    "case_id": "CASE-1764213479",
+    "userName": "Priyanshu",
+    "securityIdentifier": "S-13479",
+    "cardEnding": "1111",
+    "case": "confirmed_fraud",
+    "transactionAmount": "$19.99",
+    "transactionName": "Mock Merchant",
+    "transactionTime": "2025-11-27T08:47:59.482020",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "mockstore.example.com",
+    "securityQuestion": "What are the last 4 digits of the card on file?",
+    "outcome_note": "User confirmed fraud. Card blocked and dispute raised.",
+    "updated_at": "2025-11-27T08:55:26.403949"
+  },
+  {
+    "case_id": "CASE-1764214070",
+    "userName": "Subham",
+    "securityIdentifier": "S-14070",
+    "cardEnding": "1111",
+    "case": "verification_failed",
+    "transactionAmount": "$19.99",
+    "transactionName": "Mock Merchant",
+    "transactionTime": "2025-11-27T08:57:50.463988",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "mockstore.example.com",
+    "securityQuestion": "What are the last 4 digits of the card on file?",
+    "outcome_note": "User refused to provide last 4 digits of card for verification.",
+    "updated_at": "2025-11-27T08:58:28.003614"
+  },
+  {
+    "case_id": "CASE-1764214286",
+    "userName": "Subam",
+    "securityIdentifier": "S-14286",
+    "cardEnding": "1111",
+    "case": "pending_review",
+    "transactionAmount": "$19.99",
+    "transactionName": "Mock Merchant",
+    "transactionTime": "2025-11-27T09:01:26.263820",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "mockstore.example.com",
+    "securityQuestion": "What are the last 4 digits of the card on file?",
+    "outcome_note": "",
+    "updated_at": null
+  },
+  {
+    "case_id": "CASE-1764214417",
+    "userName": "Jagan",
+    "securityIdentifier": "S-14417",
+    "cardEnding": "1111",
+    "case": "verification_failed",
+    "transactionAmount": "$19.99",
+    "transactionName": "Mock Merchant",
+    "transactionTime": "2025-11-27T09:03:37.973549",
+    "transactionCategory": "e-commerce",
+    "transactionSource": "mockstore.example.com",
+    "securityQuestion": "What are the last 4 digits of the card on file?",
+    "outcome_note": "Security verification failed.",
+    "updated_at": "2025-11-27T09:04:00.916257"
+  }
+]

@@ -1,0 +1,16 @@
+﻿[
+  {
+     case_id: CASE-0001,
+    account_name: Test Customer,
+    card_last4: 1234,
+    transaction: {
+      amount: USD 349.99,
+      merchant: Lux Gadget Co.,
+      date: 2025-11-20 14:08,
+      location: Online
+    },
+    status: open,
+    outcome_note: null,
+    history: []
+  }
+]
